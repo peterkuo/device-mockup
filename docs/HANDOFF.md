@@ -52,3 +52,11 @@ node tools/preview.mjs
 ## 已知限制與下一步
 - `Beta` 期：剪貼簿「複製圖片」在 `file://` 或部分舊瀏覽器會安全降級提示改用「下載 PNG」。
 - 待 GH 發布員發布上線後，依正式網址完成線上 `smoke --url` 與 GoatCounter 請求確認；日後轉正式版前再補做 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T12:19:31.995Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/device-mockup（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/device-mockup/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs device-mockup --sync --queue` 投遞至 `webApps` 待合批收錄。
