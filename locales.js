@@ -81,7 +81,8 @@ const messages = {
     "guideDrop": "Click **Upload**, **drag & drop**, or **paste (Ctrl+V / ⌘V)** a screenshot onto the preview. In Combo or Dual mode, add a second screen or use built-in samples.",
     "guideShadow": "Drag the **angle dial** or sliders to steer directional shadows, depth, scale, and gradient backdrops. Switch between Cover and Contain image fit anytime.",
     "guideExport": "Pick **1×** or **2× HD** and press **Download PNG** for clean watermark-free export. **Share** copies only your framing style link, never your image.",
-    "guidePrivacy": "All rendering happens **100% locally in your browser**. Screenshots are never uploaded or saved to any server."
+    "guidePrivacy": "All rendering happens **100% locally in your browser**. Screenshots are never uploaded or saved to any server.",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -163,7 +164,8 @@ const messages = {
     "guideDrop": "點選**上傳截圖**、直接**拖放圖片**到預覽區，或按 **Ctrl+V / ⌘V 貼上**截圖。雙機與雙手機模式可另傳第二張圖。",
     "guideShadow": "拖曳**陰影角度旋鈕**或滑桿即可即時調整光源方向、陰影深度、縮放與漸層底圖，也能切換填滿或完整顯示截圖。",
     "guideExport": "選擇 **1×** 或 **2× HD** 後按**下載 PNG** 即可無浮水印輸出。**分享樣式**只包含外框與配色參數，絕不包含您的圖片。",
-    "guidePrivacy": "所有渲染與匯出都在**本機瀏覽器完成**，截圖絕不上傳至任何伺服器。"
+    "guidePrivacy": "所有渲染與匯出都在**本機瀏覽器完成**，截圖絕不上傳至任何伺服器。",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -245,7 +247,8 @@ const messages = {
     "guideDrop": "点击**上传截图**、**拖放图片**或按 **Ctrl+V / ⌘V 粘贴**截图。组合和双手机模式支持第二张图片。",
     "guideShadow": "拖动**角度旋钮**或滑块调整阴影方向、深度、缩放和渐变背景。",
     "guideExport": "选择 **1×** 或 **2× HD** 并点击**下载 PNG** 即可无水印导出。**分享样式**仅含参数，不含图片。",
-    "guidePrivacy": "全部渲染均在**本地浏览器完成**，图片不会上传到任何服务器。"
+    "guidePrivacy": "全部渲染均在**本地浏览器完成**，图片不会上传到任何服务器。",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -327,7 +330,8 @@ const messages = {
     "guideDrop": "**アップロード**、**ドラッグ＆ドロップ**、**貼り付け (Ctrl+V / ⌘V)** で画像を配置できます。",
     "guideShadow": "**角度ダイヤル**やスライダーで影の向き・深さ・背景グラデーションを調整できます。",
     "guideExport": "**1× / 2× HD** を選んで **PNG 保存**。**共有**はスタイル設定のみを含みます。",
-    "guidePrivacy": "処理はすべて**端末内で完結**し、画像はサーバーへ送信されません。"
+    "guidePrivacy": "処理はすべて**端末内で完結**し、画像はサーバーへ送信されません。",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -409,7 +413,8 @@ const messages = {
     "guideDrop": "**업로드**, **드래그 앤 드롭**, **붙여넣기(Ctrl+V / ⌘V)**로 이미지를 넣을 수 있습니다.",
     "guideShadow": "**각도 다이얼**과 슬라이더로 그림자 방향, 깊이, 배경 그라데이션을 조절하세요.",
     "guideExport": "**1× / 2× HD**를 선택하고 **PNG 저장**을 누르세요. **공유**는 스타일 설정만 전달합니다.",
-    "guidePrivacy": "모든 렌더링은 **브라우저 내부에서만** 처리되며 이미지는 업로드되지 않습니다."
+    "guidePrivacy": "모든 렌더링은 **브라우저 내부에서만** 처리되며 이미지는 업로드되지 않습니다.",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -491,7 +496,8 @@ const messages = {
     "guideDrop": "Pulsa **Subir**, **arrastra** o **pega (Ctrl+V / ⌘V)** una captura en la vista previa.",
     "guideShadow": "Gira el **dial de ángulo** o los controles deslizantes para ajustar sombra y fondo.",
     "guideExport": "Elige **1×** o **2× HD** y pulsa **Descargar PNG**. **Compartir** solo copia el estilo.",
-    "guidePrivacy": "Todo se procesa **localmente en tu navegador**, sin subir imágenes."
+    "guidePrivacy": "Todo se procesa **localmente en tu navegador**, sin subir imágenes.",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -573,7 +579,8 @@ const messages = {
     "guideDrop": "Clique em **Enviar**, **arraste** ou **cole (Ctrl+V / ⌘V)** uma captura.",
     "guideShadow": "Arraste o **seletor de ângulo** e controles para ajustar sombra e gradiente.",
     "guideExport": "Escolha **1×** ou **2× HD** e clique em **Baixar PNG**. **Compartilhar** envia só o estilo.",
-    "guidePrivacy": "Tudo roda **100% no navegador**, sem envio de imagens."
+    "guidePrivacy": "Tudo roda **100% no navegador**, sem envio de imagens.",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -655,7 +662,8 @@ const messages = {
     "guideDrop": "Utilisez **Importer**, **glissez-déposez** ou **collez (Ctrl+V / ⌘V)** une capture.",
     "guideShadow": "Tournez le **cadran d’angle** et les curseurs pour régler l’ombre et le fond.",
     "guideExport": "Choisissez **1×** ou **2× HD** puis **Télécharger PNG**. **Partager** ne contient que le style.",
-    "guidePrivacy": "Tout est généré **localement dans votre navigateur**, sans envoi."
+    "guidePrivacy": "Tout est généré **localement dans votre navigateur**, sans envoi.",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -737,7 +745,8 @@ const messages = {
     "guideDrop": "Über **Laden**, **Drag & Drop** oder **Einfügen (Strg+V / ⌘V)** ein Bild einsetzen.",
     "guideShadow": "Mit dem **Winkelregler** und Slidern Schatten und Verlauf steuern.",
     "guideExport": "**1×** oder **2× HD** wählen und **PNG speichern**. **Teilen** enthält nur Stilparameter.",
-    "guidePrivacy": "Alles läuft **lokal im Browser**, ohne Bild-Upload."
+    "guidePrivacy": "Alles läuft **lokal im Browser**, ohne Bild-Upload.",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -819,7 +828,8 @@ const messages = {
     "guideDrop": "Premi **Carica**, **trascina** o **incolla (Ctrl+V / ⌘V)** uno screenshot.",
     "guideShadow": "Regola **angolo**, profondità e gradiente direttamente dal pannello.",
     "guideExport": "Scegli **1×** o **2× HD** e premi **Scarica PNG**. **Condividi** copia solo lo stile.",
-    "guidePrivacy": "Tutto avviene **in locale nel browser**, senza caricamenti."
+    "guidePrivacy": "Tutto avviene **in locale nel browser**, senza caricamenti.",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -901,7 +911,8 @@ const messages = {
     "guideDrop": "Нажмите **Загрузить**, **перетащите** или **вставьте (Ctrl+V / ⌘V)** скриншот.",
     "guideShadow": "Поверните **регулятор угла** для настройки света, тени и градиента.",
     "guideExport": "Выберите **1×** или **2× HD** и нажмите **Скачать PNG**. **Поделиться** передаёт только стиль.",
-    "guidePrivacy": "Всё обрабатывается **локально в браузере**, без загрузки на сервер."
+    "guidePrivacy": "Всё обрабатывается **локально в браузере**, без загрузки на сервер.",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -983,7 +994,8 @@ const messages = {
     "guideDrop": "**Yükle**, **sürükle-bırak** veya **yapıştır (Ctrl+V / ⌘V)** ile görsel ekleyin.",
     "guideShadow": "**Açı kadranı** ve kaydırıcılarla gölge yönü ve gradyanı ayarlayın.",
     "guideExport": "**1×** veya **2× HD** seçip **PNG indir** deyin. **Paylaş** yalnızca stili içerir.",
-    "guidePrivacy": "Tüm işlem **tarayıcınızda yerel** yapılır; görsel yüklenmez."
+    "guidePrivacy": "Tüm işlem **tarayıcınızda yerel** yapılır; görsel yüklenmez.",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -1065,7 +1077,8 @@ const messages = {
     "guideDrop": "اضغط **رفع** أو **اسحب وأفلت** أو **الصق (Ctrl+V / ⌘V)** لقطة شاشة.",
     "guideShadow": "حرّك **قرص الزاوية** والمؤشرات لضبط اتجاه الظل والتدرّج.",
     "guideExport": "اختر **1×** أو **2× HD** ثم **تنزيل PNG**. **مشاركة** تنسخ النمط فقط.",
-    "guidePrivacy": "تتم المعالجة **محليًا داخل المتصفح** ولا تُرفع الصور أبدًا."
+    "guidePrivacy": "تتم المعالجة **محليًا داخل المتصفح** ولا تُرفع الصور أبدًا.",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -1147,7 +1160,8 @@ const messages = {
     "guideDrop": "**अपलोड**, **ड्रैग व ड्रॉप** या **पेस्ट (Ctrl+V / ⌘V)** से स्क्रीनशॉट जोड़ें।",
     "guideShadow": "**एंगल डायल** से छाया की दिशा और ग्रेडिएंट बदलें।",
     "guideExport": "**1× / 2× HD** चुनकर **PNG डाउनलोड** करें। **शेयर** में केवल स्टाइल रहता है।",
-    "guidePrivacy": "सब कुछ **आपके ब्राउज़र में स्थानीय** रूप से चलता है।"
+    "guidePrivacy": "सब कुछ **आपके ब्राउज़र में स्थानीय** रूप से चलता है।",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -1229,7 +1243,8 @@ const messages = {
     "guideDrop": "**আপলোড**, **ড্র্যাগ-ড্রপ** বা **পেস্ট (Ctrl+V / ⌘V)** করে ছবি দিন।",
     "guideShadow": "**অ্যাঙ্গেল ডায়াল** ও স্লাইডার দিয়ে ছায়া ও গ্রেডিয়েন্ট সাজান।",
     "guideExport": "**1× / 2× HD** বেছে **PNG নামান**। **শেয়ার** শুধু স্টাইল কপি করে।",
-    "guidePrivacy": "সব কাজ **ব্রাউজারেই স্থানীয়ভাবে** হয়, ছবি আপলোড হয় না।"
+    "guidePrivacy": "সব কাজ **ব্রাউজারেই স্থানীয়ভাবে** হয়, ছবি আপলোড হয় না।",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -1311,7 +1326,8 @@ const messages = {
     "guideDrop": "Klik **Unggah**, **seret & lepas**, atau **tempel (Ctrl+V / ⌘V)** gambar.",
     "guideShadow": "Putar **dial sudut** dan slider untuk mengatur bayangan serta gradasi.",
     "guideExport": "Pilih **1× / 2× HD** lalu **Unduh PNG**. **Bagikan** hanya mengirim gaya.",
-    "guidePrivacy": "Semua diproses **lokal di browser**, tanpa unggah gambar."
+    "guidePrivacy": "Semua diproses **lokal di browser**, tanpa unggah gambar.",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -1393,7 +1409,8 @@ const messages = {
     "guideDrop": "Nhấn **Tải ảnh**, **kéo thả** hoặc **dán (Ctrl+V / ⌘V)** ảnh chụp màn hình.",
     "guideShadow": "Xoay **nút góc** và thanh trượt để chỉnh hướng bóng và màu nền.",
     "guideExport": "Chọn **1× / 2× HD** rồi nhấn **Tải PNG**. **Chia sẻ** chỉ lưu thông số kiểu.",
-    "guidePrivacy": "Mọi xử lý đều **cục bộ trên trình duyệt**, không tải ảnh lên máy chủ."
+    "guidePrivacy": "Mọi xử lý đều **cục bộ trên trình duyệt**, không tải ảnh lên máy chủ.",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -1475,7 +1492,8 @@ const messages = {
     "guideDrop": "กด**อัปโหลด**, **ลากวาง** หรือ**วาง (Ctrl+V / ⌘V)** ภาพหน้าจอได้ทันที",
     "guideShadow": "หมุน**ปุ่มมุมแสง**และตัวเลื่อนเพื่อปรับเงาและพื้นหลังไล่สี",
     "guideExport": "เลือก **1× / 2× HD** แล้วกด**ดาวน์โหลด PNG** ส่วนปุ่ม**แชร์**จะส่งเฉพาะสไตล์",
-    "guidePrivacy": "ประมวลผล**ในเบราว์เซอร์ทั้งหมด** ไม่อัปโหลดภาพไปยังเซิร์ฟเวอร์"
+    "guidePrivacy": "ประมวลผล**ในเบราว์เซอร์ทั้งหมด** ไม่อัปโหลดภาพไปยังเซิร์ฟเวอร์",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
